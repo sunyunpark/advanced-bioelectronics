@@ -6,94 +6,31 @@
   <meta name="description" content="Advanced Bioelectronics develops integrated circuits for next-generation neural interfaces and bioelectronic systems." />
   <title>Advanced Bioelectronics</title>
   <link rel="stylesheet" href="./style.css" />
+  <style>
+
+.hero h1 {text-wrap:balance;font-size:min(5.65vw,74px)} @media(max-width:900px){.hero h1{font-size:min(11.25vw,66px)}} .hero-visual {min-width:0; min-height:0}
+.hero-visual img {display:block;width:100%;max-width:490px;height:auto;border-radius:16px;box-shadow:0 16px 38px rgba(9,29,52,.17)}
+</style>
 </head>
 
 <body>
   <header class="site-header">
     <div class="nav-wrap">
       <a class="brand" href="#home" aria-label="Advanced Bioelectronics home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" aria-hidden="true" style="flex-shrink:0;display:block" viewBox="127 117 1000 1000">
+  <title>Advanced Bioelectronics</title>
+  <rect x="241" y="262" width="768" height="722" rx="94" fill="#000"/>
+  <path fill="none" stroke="#000" stroke-width="56" stroke-linecap="round" d="M425 170V285M805 170V285M425 962V1062M805 962V1062M168 441H265M168 787H265M985 441H1084M985 787H1084"/>
+  <path fill="#fff" d="M241 601H450Q471 601 477 627L513 794Q557 554 610 369C620 337 659 337 669 369L749 685L775 620Q782 601 803 601H1009V642H822Q814 642 812 649L771 745C761 770 727 769 718 744L637 433Q585 618 540 886C533 921 500 922 490 886L436 651Q434 642 426 642H241Z"/>
+</svg>
 
-        <!-- ABE Logo 04 -->
-        <svg width="42" height="42"
-             viewBox="127 117 1000 1000"
-             xmlns="http://www.w3.org/2000/svg"
-             aria-hidden="true"
-             style="flex-shrink:0; display:block;">
-
-          <!-- Chip body -->
-          <rect x="241"
-                y="262"
-                width="768"
-                height="722"
-                rx="94"
-                fill="#000000"/>
-
-          <!-- Chip pins -->
-          <path fill="none"
-                stroke="#000000"
-                stroke-width="56"
-                stroke-linecap="round"
-                d="
-                  M425 170 V285
-                  M805 170 V285
-                  M425 962 V1062
-                  M805 962 V1062
-                  M168 441 H265
-                  M168 787 H265
-                  M985 441 H1084
-                  M985 787 H1084
-                "/>
-
-          <!-- White neural spike -->
-          <path fill="#FFFFFF"
-                d="
-                  M241 601
-                  H450
-                  Q471 601 477 627
-                  L513 794
-                  Q557 554 610 369
-                  C620 337 659 337 669 369
-                  L749 685
-                  L775 620
-                  Q782 601 803 601
-                  H1009
-                  V642
-                  H822
-                  Q814 642 812 649
-                  L771 745
-                  C761 770 727 769 718 744
-                  L637 433
-                  Q585 618 540 886
-                  C533 921 500 922 490 886
-                  L436 651
-                  Q434 642 426 642
-                  H241
-                  Z
-                "/>
-        </svg>
-
-        <!-- Company Name - Two Lines / Small Caps -->
-        <span class="brand-name"
-              aria-hidden="true"
-              style="
-                display:grid;
-                line-height:1.08;
-                white-space:nowrap;
-                letter-spacing:0.045em;
-                color:#002060;
-                font-variant-caps:small-caps;
-                font-size:clamp(16px,2vw,18px);
-              ">
+        <span class="brand-name" style="display:grid;line-height:1.08;white-space:nowrap;letter-spacing:.045em;color:#002060;font-variant-caps:small-caps;font-size:clamp(16px,2vw,18px)">
           <span>Advanced</span>
           <span>BioElectronics</span>
         </span>
-
       </a>
 
-      <button class="menu-button"
-              type="button"
-              aria-label="Open navigation"
-              aria-expanded="false">
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
 
@@ -107,142 +44,37 @@
   </header>
 
   <main>
-
-    <!-- HERO -->
     <section class="hero" id="home">
       <div class="hero-grid">
         <div class="hero-copy reveal">
           <p class="eyebrow">NEURAL INTERFACE MICROELECTRONICS</p>
-
-          <h1>
-            Integrated Circuits for<br />
-            Next-Generation Neural Interfaces
-          </h1>
-
+          <h1>Integrated Circuits for<br />Next-Generation Neural Interfaces</h1>
           <p class="hero-lead">
             Advanced Bioelectronics develops low-power, high-performance integrated circuits
             for neural recording, stimulation, and advanced bioelectronic interfaces.
           </p>
 
           <div class="hero-actions">
-            <a class="button button-primary" href="#technology">
-              Explore Technology
-            </a>
-            <a class="button button-secondary" href="#contact">
-              Contact
-            </a>
+            <a class="button button-primary" href="#technology">Explore Technology</a>
+            <a class="button button-secondary" href="#contact">Contact</a>
           </div>
         </div>
 
-        <div class="hero-visual reveal"
-             aria-label="Abstract bioelectronic interface illustration">
-
-          <svg viewBox="0 0 720 520"
-               role="img"
-               aria-labelledby="visualTitle visualDesc">
-
-            <title id="visualTitle">
-              Bioelectronic integrated circuit illustration
-            </title>
-
-            <desc id="visualDesc">
-              An abstract integrated circuit connected to neural signal paths.
-            </desc>
-
-            <defs>
-              <linearGradient id="chipFill" x1="0" x2="1">
-                <stop offset="0%" stop-color="#10223e"/>
-                <stop offset="100%" stop-color="#17385e"/>
-              </linearGradient>
-
-              <filter id="glow">
-                <feGaussianBlur stdDeviation="5" result="blur"/>
-                <feMerge>
-                  <feMergeNode in="blur"/>
-                  <feMergeNode in="SourceGraphic"/>
-                </feMerge>
-              </filter>
-            </defs>
-
-            <g class="signal-lines"
-               fill="none"
-               stroke-linecap="round">
-              <path d="M36 124 C122 124, 120 210, 220 210"/>
-              <path d="M40 174 C126 174, 120 244, 220 244"/>
-              <path d="M34 348 C128 348, 120 278, 220 278"/>
-              <path d="M42 398 C130 398, 122 312, 220 312"/>
-              <path d="M500 210 C596 210, 592 120, 684 120"/>
-              <path d="M500 244 C598 244, 590 176, 680 176"/>
-              <path d="M500 278 C598 278, 590 344, 686 344"/>
-              <path d="M500 312 C598 312, 590 402, 682 402"/>
-            </g>
-
-            <g class="nodes">
-              <circle cx="36" cy="124" r="6"/>
-              <circle cx="40" cy="174" r="6"/>
-              <circle cx="34" cy="348" r="6"/>
-              <circle cx="42" cy="398" r="6"/>
-              <circle cx="684" cy="120" r="6"/>
-              <circle cx="680" cy="176" r="6"/>
-              <circle cx="686" cy="344" r="6"/>
-              <circle cx="682" cy="402" r="6"/>
-            </g>
-
-            <rect x="220" y="142"
-                  width="280" height="238"
-                  rx="28"
-                  fill="url(#chipFill)"
-                  class="chip"/>
-
-            <rect x="250" y="172"
-                  width="220" height="178"
-                  rx="18"
-                  class="chip-core"/>
-
-            <text x="360" y="248"
-                  text-anchor="middle"
-                  class="chip-label">ADVANCED</text>
-
-            <text x="360" y="278"
-                  text-anchor="middle"
-                  class="chip-label">BIOELECTRONICS</text>
-
-            <text x="360" y="318"
-                  text-anchor="middle"
-                  class="chip-sub">MIXED-SIGNAL IC</text>
-
-            <g class="pins">
-              <line x1="220" y1="190" x2="192" y2="190"/>
-              <line x1="220" y1="232" x2="192" y2="232"/>
-              <line x1="220" y1="290" x2="192" y2="290"/>
-              <line x1="220" y1="332" x2="192" y2="332"/>
-              <line x1="500" y1="190" x2="528" y2="190"/>
-              <line x1="500" y1="232" x2="528" y2="232"/>
-              <line x1="500" y1="290" x2="528" y2="290"/>
-              <line x1="500" y1="332" x2="528" y2="332"/>
-            </g>
-
-          </svg>
+        <div class="hero-visual reveal">
+          <img width="1261" height="1247" alt="Illustrative view of a wire-bonded integrated circuit die" fetchpriority="high" src="./chip.webp" />
         </div>
       </div>
 
-      <a class="scroll-cue"
-         href="#technology"
-         aria-label="Scroll to technology">
+      <a class="scroll-cue" href="#technology" aria-label="Scroll to technology">
         <span>Scroll</span>
         <span class="scroll-arrow">↓</span>
       </a>
     </section>
 
-    <!-- TECHNOLOGY -->
     <section class="section" id="technology">
       <div class="section-heading reveal">
         <p class="eyebrow">OUR TECHNOLOGY</p>
-
-        <h2>
-          Building the electronics at the interface between biology and silicon.
-        </h2>
-
+        <h2>Building the electronics at the interface between biology and silicon.</h2>
         <p>
           We focus on low-power mixed-signal circuit architectures that enable compact,
           scalable, and high-performance bioelectronic systems.
@@ -250,16 +82,13 @@
       </div>
 
       <div class="technology-grid">
-
         <article class="technology-card reveal">
           <div class="card-index">01</div>
           <h3>Neural Recording</h3>
-
           <p>
             Low-noise, low-power front-end circuits for high-channel-count neural and
             biosignal acquisition.
           </p>
-
           <ul>
             <li>Low-noise analog front ends</li>
             <li>Scalable multi-channel architectures</li>
@@ -270,12 +99,10 @@
         <article class="technology-card reveal">
           <div class="card-index">02</div>
           <h3>Neural Stimulation</h3>
-
           <p>
             Precision stimulation circuits for implantable and wearable bioelectronic
             interfaces.
           </p>
-
           <ul>
             <li>Programmable stimulation</li>
             <li>Charge-aware architectures</li>
@@ -286,23 +113,19 @@
         <article class="technology-card reveal">
           <div class="card-index">03</div>
           <h3>Mixed-Signal Integration</h3>
-
           <p>
             System-level integration of sensing, stimulation, data conversion, and
             supporting mixed-signal functions.
           </p>
-
           <ul>
             <li>ASIC architecture</li>
             <li>Analog / digital co-design</li>
             <li>Silicon validation</li>
           </ul>
         </article>
-
       </div>
     </section>
 
-    <!-- SOLUTIONS -->
     <section class="section section-dark" id="solutions">
       <div class="section-heading reveal">
         <p class="eyebrow">SOLUTIONS</p>
@@ -310,10 +133,8 @@
       </div>
 
       <div class="solution-list">
-
         <div class="solution-row reveal">
           <span class="solution-number">01</span>
-
           <div>
             <h3>Bioelectronic Interface ICs</h3>
             <p>
@@ -325,7 +146,6 @@
 
         <div class="solution-row reveal">
           <span class="solution-number">02</span>
-
           <div>
             <h3>Custom ASIC Development</h3>
             <p>
@@ -337,7 +157,6 @@
 
         <div class="solution-row reveal">
           <span class="solution-number">03</span>
-
           <div>
             <h3>Technology Collaboration</h3>
             <p>
@@ -346,14 +165,11 @@
             </p>
           </div>
         </div>
-
       </div>
     </section>
 
-    <!-- COMPANY -->
     <section class="section company-section" id="company">
       <div class="company-grid">
-
         <div class="section-heading reveal">
           <p class="eyebrow">COMPANY</p>
           <h2>Advanced Bioelectronics</h2>
@@ -364,66 +180,47 @@
             Advanced Bioelectronics is a semiconductor technology venture focused on
             integrated circuits for neural interfaces and bioelectronic systems.
           </p>
-
           <p>
             Our goal is to translate advanced circuit and system technologies into
             practical platforms for research, medical technology, and emerging
             bioelectronic applications.
           </p>
-
           <p class="status-note">
             Company information will be updated following formal incorporation.
           </p>
         </div>
-
       </div>
     </section>
 
-    <!-- CONTACT -->
     <section class="section contact-section" id="contact">
       <div class="contact-panel reveal">
         <p class="eyebrow">CONTACT</p>
-
         <h2>Let’s build the next bioelectronic interface.</h2>
-
         <p>
           For technology collaboration and business inquiries, please contact us.
         </p>
-
-        <a class="button button-primary"
-           href="mailto:sungyun.abe@gmail.com">
-          sungyun.abe@gmail.com
+        <a class="button button-primary" href="mailto:sungyun@abesemi.com">
+          sungyun@abesemi.com
         </a>
-
+        
       </div>
     </section>
-
   </main>
 
-  <!-- FOOTER -->
   <footer>
     <div class="footer-wrap">
-      <span>
-        © <span id="year"></span> Advanced Bioelectronics
-      </span>
-
-      <span>
-        Bioelectronic Integrated Circuit Technology
-      </span>
+      <span>© <span id="year"></span> Advanced Bioelectronics</span>
+      <span>Bioelectronic Integrated Circuit Technology</span>
     </div>
   </footer>
 
-  <!-- JAVASCRIPT -->
   <script>
     const menuButton = document.querySelector('.menu-button');
     const nav = document.querySelector('.nav');
 
     menuButton.addEventListener('click', () => {
       const open = nav.classList.toggle('open');
-      menuButton.setAttribute(
-        'aria-expanded',
-        open ? 'true' : 'false'
-      );
+      menuButton.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
 
     document.querySelectorAll('.nav a').forEach(link => {
@@ -435,21 +232,12 @@
 
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
+        if (entry.isIntersecting) entry.target.classList.add('visible');
       });
-    }, {
-      threshold: 0.12
-    });
+    }, { threshold: 0.12 });
 
-    document.querySelectorAll('.reveal').forEach(el => {
-      observer.observe(el);
-    });
-
-    document.getElementById('year').textContent =
-      new Date().getFullYear();
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
-
 </body>
 </html>
