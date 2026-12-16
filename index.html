@@ -4,34 +4,131 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Advanced Bioelectronics develops integrated circuits for next-generation neural interfaces and bioelectronic systems." />
-  <title>Advanced Bioelectronics</title>
-  <link rel="stylesheet" href="./style.css" />
-  <style>
 
-.hero h1 {text-wrap:balance;font-size:min(5.65vw,74px)} @media(max-width:900px){.hero h1{font-size:min(11.25vw,66px)}} .hero-visual {min-width:0; min-height:0}
-.hero-visual img {display:block;width:100%;max-width:490px;height:auto;border-radius:16px;box-shadow:0 16px 38px rgba(9,29,52,.17)}
-</style>
+  <title>Advanced Bioelectronics</title>
+
+  <link rel="stylesheet" href="./style.css" />
+
+  <style>
+    .hero h1 {
+      text-wrap: balance;
+      font-size: min(5.65vw, 74px);
+    }
+
+    @media (max-width: 900px) {
+      .hero h1 {
+        font-size: min(11.25vw, 66px);
+      }
+    }
+
+    .hero-visual {
+      min-width: 0;
+      min-height: 0;
+    }
+
+    .hero-visual img {
+      display: block;
+      width: 100%;
+      max-width: 490px;
+      height: auto;
+      border-radius: 16px;
+      box-shadow: 0 16px 38px rgba(9,29,52,.17);
+    }
+  </style>
 </head>
 
 <body>
+
   <header class="site-header">
     <div class="nav-wrap">
-      <a class="brand" href="#home" aria-label="Advanced Bioelectronics home">
-        <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" aria-hidden="true" style="flex-shrink:0;display:block" viewBox="127 117 1000 1000">
-  <title>Advanced Bioelectronics</title>
-  <rect x="241" y="262" width="768" height="722" rx="94" fill="#000"/>
-  <path fill="none" stroke="#000" stroke-width="56" stroke-linecap="round" d="M425 170V285M805 170V285M425 962V1062M805 962V1062M168 441H265M168 787H265M985 441H1084M985 787H1084"/>
-  <path fill="#fff" d="M241 601H450Q471 601 477 627L513 794Q557 554 610 369C620 337 659 337 669 369L749 685L775 620Q782 601 803 601H1009V642H822Q814 642 812 649L771 745C761 770 727 769 718 744L637 433Q585 618 540 886C533 921 500 922 490 886L436 651Q434 642 426 642H241Z"/>
-</svg>
 
-        <span class="brand-name" style="display:grid;line-height:1.08;white-space:nowrap;letter-spacing:.045em;color:#002060;font-variant-caps:small-caps;font-size:clamp(16px,2vw,18px)">
+      <a class="brand" href="#home"
+         aria-label="Advanced Bioelectronics home">
+
+        <!-- ABE Logo 05 : Michigan Blue & Maize -->
+        <svg xmlns="http://www.w3.org/2000/svg"
+             width="42"
+             height="42"
+             aria-hidden="true"
+             style="flex-shrink:0;display:block"
+             viewBox="227 227 800 800">
+
+          <title>Advanced Bioelectronics | Logo 05</title>
+
+          <!-- Chip -->
+          <rect
+            id="chip"
+            x="241"
+            y="261"
+            width="772"
+            height="731"
+            fill="#00274C"
+          />
+
+          <!-- Pin 1 -->
+          <circle
+            id="pin-1"
+            cx="925.5"
+            cy="345.5"
+            r="23"
+            fill="#FFCB05"
+          />
+
+          <!-- Neural Spike -->
+          <path
+            id="neural-spike"
+            fill="#FFFFFF"
+            d="
+              M241 600.5
+              H450
+              Q471 600.5 477 627
+              L513 794
+              Q557 554 610 369
+              C620 337 659 337 669 369
+              L750 685
+              L776 620
+              Q783 600.5 804 600.5
+              H1013
+              V641.5
+              H823
+              Q815 641.5 812 649
+              L772 745
+              C762 770 728 769 718 744
+              L638 433
+              Q585 618 540 886
+              C533 921 500 922 490 886
+              L436 651
+              Q434 641.5 426 641.5
+              H241
+              Z
+            "
+          />
+        </svg>
+
+        <!-- Company Name -->
+        <span class="brand-name"
+              style="
+                display:grid;
+                line-height:1.08;
+                white-space:nowrap;
+                letter-spacing:.045em;
+                color:#002060;
+                font-variant-caps:small-caps;
+                font-size:clamp(16px,2vw,18px);
+              ">
           <span>Advanced</span>
           <span>BioElectronics</span>
         </span>
+
       </a>
 
-      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
+      <button class="menu-button"
+              type="button"
+              aria-label="Open navigation"
+              aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
 
       <nav class="nav" aria-label="Primary navigation">
@@ -40,191 +137,313 @@
         <a href="#company">Company</a>
         <a href="#contact">Contact</a>
       </nav>
+
     </div>
   </header>
 
   <main>
+
+    <!-- HERO -->
     <section class="hero" id="home">
       <div class="hero-grid">
+
         <div class="hero-copy reveal">
-          <p class="eyebrow">NEURAL INTERFACE MICROELECTRONICS</p>
-         <h1 style="font-size:clamp(28px, 4.4vw, 60px); line-height:1.12;">
-          Integrated Circuits<br>
-          for Next-Generation<br>
-          Neural Interfaces
-        </h1>
+
+          <p class="eyebrow">
+            NEURAL INTERFACE MICROELECTRONICS
+          </p>
+
+          <h1 style="
+            font-size:clamp(28px,4.4vw,60px);
+            line-height:1.12;
+          ">
+            Integrated Circuits<br />
+            for Next-Generation<br />
+            Neural Interfaces
+          </h1>
+
           <p class="hero-lead">
-            Advanced Bioelectronics develops low-power, high-performance integrated circuits
-            for neural recording, stimulation, and advanced bioelectronic interfaces.
+            Advanced Bioelectronics develops low-power,
+            high-performance integrated circuits for neural
+            recording, stimulation, and advanced bioelectronic
+            interfaces.
           </p>
 
           <div class="hero-actions">
-            <a class="button button-primary" href="#technology">Explore Technology</a>
-            <a class="button button-secondary" href="#contact">Contact</a>
+            <a class="button button-primary"
+               href="#technology">
+              Explore Technology
+            </a>
+
+            <a class="button button-secondary"
+               href="#contact">
+              Contact
+            </a>
           </div>
+
         </div>
 
         <div class="hero-visual reveal">
-          <img width="1261" height="1247" alt="Illustrative view of a wire-bonded integrated circuit die" fetchpriority="high" src="./chip.webp" />
+          <img
+            width="1261"
+            height="1247"
+            alt="Illustrative view of a wire-bonded integrated circuit die"
+            fetchpriority="high"
+            src="./chip.webp"
+          />
         </div>
+
       </div>
 
-      <a class="scroll-cue" href="#technology" aria-label="Scroll to technology">
+      <a class="scroll-cue"
+         href="#technology"
+         aria-label="Scroll to technology">
         <span>Scroll</span>
         <span class="scroll-arrow">↓</span>
       </a>
+
     </section>
 
+    <!-- TECHNOLOGY -->
     <section class="section" id="technology">
+
       <div class="section-heading reveal">
+
         <p class="eyebrow">OUR TECHNOLOGY</p>
-        <h2>Building the electronics at the interface between biology and silicon.</h2>
+
+        <h2>
+          Building the electronics at the interface
+          between biology and silicon.
+        </h2>
+
         <p>
-          We focus on low-power mixed-signal circuit architectures that enable compact,
-          scalable, and high-performance bioelectronic systems.
+          We focus on low-power mixed-signal circuit
+          architectures that enable compact, scalable,
+          and high-performance bioelectronic systems.
         </p>
+
       </div>
 
       <div class="technology-grid">
+
         <article class="technology-card reveal">
+
           <div class="card-index">01</div>
+
           <h3>Neural Recording</h3>
+
           <p>
-            Low-noise, low-power front-end circuits for high-channel-count neural and
-            biosignal acquisition.
+            Low-noise, low-power front-end circuits for
+            high-channel-count neural and biosignal acquisition.
           </p>
+
           <ul>
             <li>Low-noise analog front ends</li>
             <li>Scalable multi-channel architectures</li>
             <li>Energy-efficient data acquisition</li>
           </ul>
+
         </article>
 
         <article class="technology-card reveal">
+
           <div class="card-index">02</div>
+
           <h3>Neural Stimulation</h3>
+
           <p>
-            Precision stimulation circuits for implantable and wearable bioelectronic
-            interfaces.
+            Precision stimulation circuits for implantable
+            and wearable bioelectronic interfaces.
           </p>
+
           <ul>
             <li>Programmable stimulation</li>
             <li>Charge-aware architectures</li>
             <li>Compact system integration</li>
           </ul>
+
         </article>
 
         <article class="technology-card reveal">
+
           <div class="card-index">03</div>
+
           <h3>Mixed-Signal Integration</h3>
+
           <p>
-            System-level integration of sensing, stimulation, data conversion, and
-            supporting mixed-signal functions.
+            System-level integration of sensing, stimulation,
+            data conversion, and supporting mixed-signal functions.
           </p>
+
           <ul>
             <li>ASIC architecture</li>
             <li>Analog / digital co-design</li>
             <li>Silicon validation</li>
           </ul>
+
         </article>
+
       </div>
     </section>
 
+    <!-- SOLUTIONS -->
     <section class="section section-dark" id="solutions">
+
       <div class="section-heading reveal">
+
         <p class="eyebrow">SOLUTIONS</p>
-        <h2>From circuit architecture to validated silicon.</h2>
+
+        <h2>
+          From circuit architecture to validated silicon.
+        </h2>
+
       </div>
 
       <div class="solution-list">
+
         <div class="solution-row reveal">
+
           <span class="solution-number">01</span>
+
           <div>
             <h3>Bioelectronic Interface ICs</h3>
+
             <p>
-              Integrated circuits optimized for neural and physiological signal interfaces,
-              with emphasis on power, noise, area, and scalability.
+              Integrated circuits optimized for neural
+              and physiological signal interfaces, with
+              emphasis on power, noise, area, and scalability.
             </p>
           </div>
+
         </div>
 
         <div class="solution-row reveal">
+
           <span class="solution-number">02</span>
+
           <div>
             <h3>Custom ASIC Development</h3>
+
             <p>
-              Application-specific mixed-signal IC development spanning architecture,
-              transistor-level implementation, verification, and silicon evaluation.
+              Application-specific mixed-signal IC development
+              spanning architecture, transistor-level
+              implementation, verification, and silicon evaluation.
             </p>
           </div>
+
         </div>
 
         <div class="solution-row reveal">
+
           <span class="solution-number">03</span>
+
           <div>
             <h3>Technology Collaboration</h3>
+
             <p>
-              Technical collaboration for next-generation biomedical and neural interface
-              systems requiring specialized semiconductor solutions.
+              Technical collaboration for next-generation
+              biomedical and neural interface systems requiring
+              specialized semiconductor solutions.
             </p>
           </div>
+
         </div>
+
       </div>
     </section>
 
+    <!-- COMPANY -->
     <section class="section company-section" id="company">
+
       <div class="company-grid">
+
         <div class="section-heading reveal">
+
           <p class="eyebrow">COMPANY</p>
+
           <h2>Advanced Bioelectronics</h2>
+
         </div>
 
         <div class="company-copy reveal">
+
           <p class="company-lead">
-            Advanced Bioelectronics is a semiconductor technology venture focused on
-            integrated circuits for neural interfaces and bioelectronic systems.
+            Advanced Bioelectronics is a semiconductor
+            technology venture focused on integrated circuits
+            for neural interfaces and bioelectronic systems.
           </p>
+
           <p>
-            Our goal is to translate advanced circuit and system technologies into
-            practical platforms for research, medical technology, and emerging
+            Our goal is to translate advanced circuit and
+            system technologies into practical platforms
+            for research, medical technology, and emerging
             bioelectronic applications.
           </p>
+
           <p class="status-note">
-            Company information will be updated following formal incorporation.
+            Company information will be updated following
+            formal incorporation.
           </p>
+
         </div>
+
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section class="section contact-section" id="contact">
+
       <div class="contact-panel reveal">
+
         <p class="eyebrow">CONTACT</p>
-        <h2>Let’s build the next bioelectronic interface.</h2>
+
+        <h2>
+          Let’s build the next bioelectronic interface.
+        </h2>
+
         <p>
-          For technology collaboration and business inquiries, please contact us.
+          For technology collaboration and business inquiries,
+          please contact us.
         </p>
-        <a class="button button-primary" href="mailto:sungyun@abesemi.com">
+
+        <a class="button button-primary"
+           href="mailto:sungyun@abesemi.com">
           sungyun@abesemi.com
         </a>
-        
+
       </div>
+
     </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer>
     <div class="footer-wrap">
-      <span>© <span id="year"></span> Advanced Bioelectronics</span>
-      <span>Bioelectronic Integrated Circuit Technology</span>
+
+      <span>
+        © <span id="year"></span> Advanced Bioelectronics
+      </span>
+
+      <span>
+        Bioelectronic Integrated Circuit Technology
+      </span>
+
     </div>
   </footer>
 
+  <!-- JAVASCRIPT -->
   <script>
     const menuButton = document.querySelector('.menu-button');
     const nav = document.querySelector('.nav');
 
     menuButton.addEventListener('click', () => {
       const open = nav.classList.toggle('open');
-      menuButton.setAttribute('aria-expanded', open ? 'true' : 'false');
+
+      menuButton.setAttribute(
+        'aria-expanded',
+        open ? 'true' : 'false'
+      );
     });
 
     document.querySelectorAll('.nav a').forEach(link => {
@@ -236,12 +455,21 @@
 
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('visible');
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
       });
-    }, { threshold: 0.12 });
+    }, {
+      threshold: 0.12
+    });
 
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-    document.getElementById('year').textContent = new Date().getFullYear();
+    document.querySelectorAll('.reveal').forEach(el => {
+      observer.observe(el);
+    });
+
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
   </script>
+
 </body>
 </html>
